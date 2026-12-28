@@ -2,7 +2,7 @@
 
 A collection of Arduino sketches and electronics experiments documenting my early journey into **embedded systems, electronics, and hardware programming**.
 
-These projects were developed in 2025, when I was 14 years old and had just gotten my first Arduino kit. What started as simple experiments with LEDs gradually introduced me to sensors, displays, motors, and hardware interaction.
+These projects were developed in 2024 to 2025, when I was 14 years old and had just gotten my first Arduino kit. What started as simple experiments with LEDs gradually introduced me to sensors, displays, motors, and hardware interaction.
 
 This repository serves as an archive of those early experiments and a reference for beginners learning to work with Arduino and electronic components.
 
@@ -88,5 +88,3 @@ It represents the starting point of my journey into embedded systems, which even
 ---
 
 **Status:** Archived collection of beginner projects and electronics experiments.
-
-**Developed:** 2025
